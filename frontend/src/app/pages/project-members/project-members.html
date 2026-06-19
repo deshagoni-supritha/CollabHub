@@ -1,0 +1,46 @@
+<div class="container mt-4">
+
+  <h1 class="fw-bold">
+    👥 Team Members
+  </h1>
+
+  <p class="text-muted">
+    Members currently joined in this project.
+  </p>
+
+  <!-- Project Owner -->
+
+  
+  
+  
+
+  <div
+    *ngFor="let member of members"
+    class="card shadow mb-3">
+
+    <div class="card-body">
+
+      <h4 class="fw-bold">
+        {{ member.userId.name }}
+      </h4>
+
+      <p class="text-muted">
+        {{ member.userId.email }}
+      </p>
+
+      <button
+  *ngIf="isOwner"
+  class="btn btn-danger btn-sm"
+  (click)="removeMember(member._id)">
+
+  Remove Member
+
+</button>
+
+
+
+    </div>
+
+  </div>
+
+</div>

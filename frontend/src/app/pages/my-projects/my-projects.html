@@ -1,0 +1,60 @@
+<div class="container mt-4">
+
+  <h1 class="fw-bold">
+    📁 My Joined Projects
+  </h1>
+
+  <p class="text-muted">
+    Projects you are currently part of.
+  </p>
+
+  <div class="row mt-4">
+
+    <div
+      *ngFor="let project of projects"
+      class="col-md-6 mb-4">
+
+      <div class="card shadow">
+
+        <div class="card-body">
+
+  <h4>
+    {{ project.title }}
+  </h4>
+
+  <p>
+    {{ project.description }}
+  </p>
+
+  <strong>
+    Skills:
+  </strong>
+
+  {{ project.skills }}
+
+  <br><br>
+
+  <a
+    [routerLink]="['/project-members', project._id]"
+    class="btn btn-primary">
+
+    View Team Members
+
+  </a>
+  <a
+  [routerLink]="['/project-applicants', project._id]"
+  class="btn btn-warning ms-2">
+
+  View Applicants
+
+</a>
+
+</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

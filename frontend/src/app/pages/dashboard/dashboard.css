@@ -1,0 +1,201 @@
+body {
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8fafc,
+      #eef2ff
+    );
+
+}
+
+.welcome-section h1 {
+
+  font-size: 3rem;
+  color: #1f2937;
+
+}
+
+.dashboard-card {
+
+  border: none;
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+
+  transition: all 0.3s ease;
+
+}
+
+.dashboard-card:hover {
+
+  transform:
+    translateY(-10px);
+
+  box-shadow:
+    0 20px 40px
+    rgba(0,0,0,0.20);
+
+}
+
+.dashboard-card .card-body {
+
+  padding: 30px;
+
+}
+
+.dashboard-card h1 {
+
+  font-size: 3rem;
+  font-weight: bold;
+
+}
+
+.dashboard-card h6 {
+
+  font-size: 1.1rem;
+  font-weight: 600;
+
+}
+
+.total-card {
+
+  background:
+    linear-gradient(
+      135deg,
+      #667eea,
+      #764ba2
+    );
+
+}
+
+.joined-card {
+
+  background:
+    linear-gradient(
+      135deg,
+      #11998e,
+      #38ef7d
+    );
+
+}
+
+.created-card {
+
+  background:
+    linear-gradient(
+      135deg,
+      #ff9966,
+      #ff5e62
+    );
+
+}
+
+.quick-action {
+
+  border-radius: 15px;
+
+  padding:
+    12px 25px;
+
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+
+}
+
+.quick-action:hover {
+
+  transform: scale(1.05);
+
+}
+
+.create-project-btn {
+
+  background: #10b981;
+  color: white;
+
+}
+
+.create-project-btn:hover {
+
+  background: #059669;
+  color: white;
+
+}
+
+.view-project-btn {
+
+  background: #f59e0b;
+  color: white;
+
+}
+
+.view-project-btn:hover {
+
+  background: #d97706;
+  color: white;
+
+}
+
+.logout-btn {
+
+  background: #ef4444;
+  color: white;
+
+}
+
+.logout-btn:hover {
+
+  background: #dc2626;
+  color: white;
+
+}
+
+.avatar {
+
+  width: 40px;
+
+  height: 40px;
+
+  border-radius: 50%;
+
+  background: white;
+
+  color: #1f2937;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-weight: bold;
+
+}
+
+.footer {
+
+  text-align: center;
+
+  margin-top: 80px;
+
+  padding-bottom: 20px;
+
+  color: gray;
+
+}
+
+.navbar {
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.15);
+
+}
+
+.container {
+
+  min-height: 90vh;
+
+}

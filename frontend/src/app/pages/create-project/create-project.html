@@ -1,0 +1,47 @@
+<div class="container mt-5">
+
+  <h2>Create Project</h2>
+
+  <form [formGroup]="projectForm" (ngSubmit)="onSubmit()">
+
+    <div class="mb-3">
+      <label>Title</label>
+      <input
+        class="form-control"
+        formControlName="title">
+    </div>
+
+    <div class="mb-3">
+      <label>Description</label>
+      <textarea
+        class="form-control"
+        formControlName="description">
+      </textarea>
+    </div>
+
+    <div class="mb-3">
+      <label>Required Skills</label>
+      <input
+        class="form-control"
+        formControlName="skills">
+    </div>
+    <div class="mb-3">
+
+  <label>Team Size</label>
+
+  <input
+    type="number"
+    class="form-control"
+    formControlName="maxMembers">
+
+</div>
+
+    <button
+      type="submit"
+      class="btn btn-success">
+      Create Project
+    </button>
+
+  </form>
+
+</div>

@@ -1,0 +1,70 @@
+<div class="register-container">
+
+  <div class="register-card">
+
+    <h1 class="logo">
+      🚀 CollabHub
+    </h1>
+
+    <p class="subtitle">
+      Create Your Account
+    </p>
+
+    <form
+      [formGroup]="registerForm"
+      (ngSubmit)="onSubmit()">
+
+      <div class="mb-3">
+
+        <label>Name</label>
+
+        <input
+          type="text"
+          class="form-control"
+          formControlName="name">
+
+      </div>
+
+      <div class="mb-3">
+
+        <label>Email</label>
+
+        <input
+          type="email"
+          class="form-control"
+          formControlName="email">
+
+      </div>
+
+      <div class="mb-3">
+
+        <label>Password</label>
+
+        <input
+          type="password"
+          class="form-control"
+          formControlName="password">
+
+      </div>
+
+      <button
+        type="submit"
+        class="btn btn-success w-100">
+
+        Create Account
+
+      </button>
+
+    </form>
+
+    <div class="text-center mt-3">
+
+      <a routerLink="/">
+        Already have an account? Sign In
+      </a>
+
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,77 @@
+<div class="container mt-4">
+
+  <h1 class="fw-bold">
+    📋 Project Applicants
+  </h1>
+
+  <p class="text-muted">
+    Review applicant skills before
+    accepting them.
+  </p>
+
+  <div
+    *ngFor="let applicant of applicants"
+    class="card shadow mb-3">
+
+    <div class="card-body">
+
+      <h4>
+
+        {{ applicant.userId.name }}
+
+      </h4>
+
+      <p class="text-muted">
+
+        {{ applicant.userId.email }}
+
+      </p>
+
+      <p>
+
+        <strong>
+          Skills:
+        </strong>
+
+        {{ applicant.skills }}
+
+      </p>
+
+      <p>
+
+        <strong>
+          Status:
+        </strong>
+
+        {{ applicant.status }}
+        <br><br>
+
+<button
+  *ngIf="
+    applicant.status === 'Pending'
+  "
+  class="btn btn-success me-2"
+  (click)="accept(applicant._id)">
+
+  Accept
+
+</button>
+
+<button
+  *ngIf="
+    applicant.status === 'Pending'
+  "
+  class="btn btn-danger"
+  (click)="reject(applicant._id)">
+
+  Reject
+
+</button>
+
+      </p>
+
+    </div>
+
+  </div>
+
+</div>

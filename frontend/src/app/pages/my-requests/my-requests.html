@@ -1,0 +1,43 @@
+<div class="container mt-4">
+
+  <h1>
+    📨 My Requests
+  </h1>
+
+  <div
+    *ngFor="let request of requests"
+    class="card mb-3 shadow">
+
+    <div class="card-body">
+
+      <h4>
+
+        {{ request.projectId.title }}
+
+      </h4>
+
+      <p>
+
+        <strong>
+          Skills:
+        </strong>
+
+        {{ request.skills }}
+
+      </p>
+
+      <p>
+
+        <strong>
+          Status:
+        </strong>
+
+        {{ request.status }}
+
+      </p>
+
+    </div>
+
+  </div>
+
+</div>

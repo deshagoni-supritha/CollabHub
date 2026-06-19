@@ -1,0 +1,29 @@
+<div class="container mt-5">
+
+  <h2>Tasks</h2>
+
+  <div
+    *ngFor="let task of tasks"
+    class="card mb-3">
+
+    <div class="card-body">
+
+      <h4>{{ task.title }}</h4>
+
+      <p>
+        Status: {{ task.status }}
+      </p>
+
+      <button
+        class="btn btn-primary"
+        (click)="updateStatus(task)">
+
+        Update Status
+
+      </button>
+
+    </div>
+
+  </div>
+
+</div>

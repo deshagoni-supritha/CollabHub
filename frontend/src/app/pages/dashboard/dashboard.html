@@ -1,0 +1,193 @@
+<nav class="navbar navbar-dark bg-dark px-4">
+
+  <a class="navbar-brand fw-bold">
+    🚀 CollabHub
+  </a>
+
+  <div class="d-flex align-items-center">
+
+    <div class="avatar me-2">
+
+      {{ user.name[0] }}
+
+    </div>
+
+    <span class="text-white">
+
+      {{ user.name }}
+
+    </span>
+
+  </div>
+
+</nav>
+
+<div class="container mt-4">
+
+  <div class="welcome-section mb-5">
+
+    <h1 class="fw-bold display-4">
+      Welcome Back, {{ user.name }} 👋
+    </h1>
+
+    <p class="text-muted fs-5">
+      Manage your projects and collaborate with your team efficiently.
+    </p>
+
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Total Projects -->
+    <div class="col-md-4">
+
+      <div class="card dashboard-card text-white total-card">
+
+        <div class="card-body text-center">
+
+          <h6>
+            📊 Total Projects
+          </h6>
+
+          <h1>
+            {{ totalProjects }}
+          </h1>
+
+          <small>
+            Active Projects
+          </small>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Joined Projects -->
+    <div class="col-md-4">
+
+      <div class="card dashboard-card text-white joined-card">
+
+        <div class="card-body text-center">
+
+          <a
+            routerLink="/my-projects"
+            class="text-decoration-none text-white">
+
+            <h6>
+              👥 My Projects Joined
+            </h6>
+
+          </a>
+
+          <h1>
+            {{ joinedCount }}
+          </h1>
+
+          <small>
+            Projects Joined
+          </small>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Created Projects -->
+    <div class="col-md-4">
+
+      <div class="card dashboard-card text-white created-card">
+
+        <div class="card-body text-center">
+
+          <a
+            routerLink="/my-created-projects"
+            class="text-decoration-none text-white">
+
+            <h6>
+              🚀 My Created Projects
+            </h6>
+
+          </a>
+
+          <h1>
+            {{ createdProjects }}
+          </h1>
+
+          <small>
+            Projects Owned
+          </small>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Quick Actions -->
+  <div class="mt-5">
+
+    <h3 class="fw-bold mb-4">
+      ⚡ Quick Actions
+    </h3>
+
+    <div class="d-flex flex-wrap gap-3">
+
+      <a
+        routerLink="/create-project"
+        class="btn quick-action create-project-btn">
+
+        🚀 Create Project
+
+      </a>
+
+      <a
+        routerLink="/projects"
+        class="btn quick-action view-project-btn">
+
+        📂 View Projects
+
+      </a>
+
+      <a
+        routerLink="/my-requests"
+        class="btn quick-action btn-info text-white">
+
+        📨 My Requests
+
+      </a>
+
+      <button
+        class="btn quick-action logout-btn"
+        (click)="logout()">
+
+        🚪 Logout
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <footer class="footer">
+
+    <h6>
+      🚀 CollabHub
+    </h6>
+
+    <small>
+      Connecting developers and projects
+    </small>
+
+    <br>
+
+    <small>
+      © 2026
+    </small>
+
+  </footer>
+
+</div>
