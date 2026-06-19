@@ -6,7 +6,7 @@ import { HttpClient } from '@angular/common/http';
 })
 export class TaskService {
 
-  private apiUrl = 'http://localhost:5000/api/tasks';
+  private apiUrl = 'https://collabhub-api-y48g.onrender.com/api/tasks';
 
   constructor(private http: HttpClient) {}
 

@@ -6,7 +6,7 @@ import { HttpClient } from '@angular/common/http';
 })
 export class TeamService {
 
-  private apiUrl = 'http://localhost:5000/api/team';
+  private apiUrl = 'https://collabhub-api-y48g.onrender.com/api/team';
 
   constructor(private http: HttpClient) {}
 

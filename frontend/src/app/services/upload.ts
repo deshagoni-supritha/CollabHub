@@ -7,7 +7,7 @@ import { HttpClient } from '@angular/common/http';
 export class UploadService {
 
   private apiUrl =
-    'http://localhost:5000/api/upload';
+    'https://collabhub-api-y48g.onrender.com/api/upload';
 
   constructor(private http: HttpClient) {}
 

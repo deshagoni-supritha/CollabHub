@@ -7,7 +7,7 @@ import { HttpClient } from '@angular/common/http';
 export class JoinRequestService {
 
   private apiUrl =
-    'http://localhost:5000/api/join-requests';
+    'https://collabhub-api-y48g.onrender.com/api/join-requests';
 
   constructor(
     private http: HttpClient

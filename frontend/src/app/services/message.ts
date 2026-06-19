@@ -7,7 +7,7 @@ import { HttpClient } from '@angular/common/http';
 export class MessageService {
 
   private apiUrl =
-    'http://localhost:5000/api/messages';
+    'https://collabhub-api-y48g.onrender.com/api/messages';
 
   constructor(
     private http: HttpClient
